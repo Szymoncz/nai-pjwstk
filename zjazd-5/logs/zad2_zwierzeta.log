@@ -1,0 +1,49 @@
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/cifar-10-python.tar.gz
+Epoch 1/10
+469/469 - 12s - 26ms/step - accuracy: 0.4421 - loss: 1.4100
+Epoch 2/10
+469/469 - 11s - 24ms/step - accuracy: 0.5724 - loss: 1.1303
+Epoch 3/10
+469/469 - 11s - 24ms/step - accuracy: 0.6183 - loss: 1.0189
+Epoch 4/10
+469/469 - 12s - 26ms/step - accuracy: 0.6473 - loss: 0.9496
+Epoch 5/10
+469/469 - 12s - 26ms/step - accuracy: 0.6712 - loss: 0.8911
+Epoch 6/10
+469/469 - 13s - 27ms/step - accuracy: 0.6920 - loss: 0.8384
+Epoch 7/10
+469/469 - 12s - 25ms/step - accuracy: 0.7100 - loss: 0.7906
+Epoch 8/10
+469/469 - 12s - 25ms/step - accuracy: 0.7263 - loss: 0.7453
+Epoch 9/10
+469/469 - 11s - 24ms/step - accuracy: 0.7451 - loss: 0.7047
+Epoch 10/10
+469/469 - 11s - 24ms/step - accuracy: 0.7599 - loss: 0.6664
+              precision    recall  f1-score   support
+ 
+        ptak       0.77      0.53      0.63      1000
+         kot       0.48      0.68      0.56      1000
+       jeleń       0.60      0.74      0.66      1000
+        pies       0.65      0.56      0.60      1000
+        żaba       0.86      0.71      0.78      1000
+         koń       0.79      0.77      0.78      1000
+ 
+    accuracy                           0.66      6000
+   macro avg       0.69      0.66      0.67      6000
+weighted avg       0.69      0.66      0.67      6000
+ 
+Macierz pomyłek (wiersz = prawda, kolumna = odpowiedź sieci):
+[[526 137 159  73  53  52]
+ [ 43 676 103 114  26  38]
+ [ 35  98 745  34  23  65]
+ [ 29 289  67 558   8  49]
+ [ 30 150  83  25 707   5]
+ [ 19  71  86  53   3 768]]
+ 
+=== Przykładowe wywołania ===
+zdjęcie 0: sieć mówi 'kot' (92%), prawda: 'kot'
+zdjęcie 1: sieć mówi 'jeleń' (93%), prawda: 'żaba'
+zdjęcie 2: sieć mówi 'żaba' (85%), prawda: 'żaba'
+zdjęcie 3: sieć mówi 'jeleń' (41%), prawda: 'żaba'
+zdjęcie 4: sieć mówi 'kot' (96%), prawda: 'kot'
+ 

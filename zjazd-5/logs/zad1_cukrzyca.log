@@ -1,0 +1,141 @@
+Epoch 1/50
+20/20 - 1s - 39ms/step - accuracy: 0.4707 - loss: 0.7680
+Epoch 2/50
+20/20 - 0s - 3ms/step - accuracy: 0.5912 - loss: 0.7058
+Epoch 3/50
+20/20 - 0s - 2ms/step - accuracy: 0.6319 - loss: 0.6611
+Epoch 4/50
+20/20 - 0s - 2ms/step - accuracy: 0.6466 - loss: 0.6297
+Epoch 5/50
+20/20 - 0s - 2ms/step - accuracy: 0.6450 - loss: 0.6064
+Epoch 6/50
+20/20 - 0s - 2ms/step - accuracy: 0.6564 - loss: 0.5869
+Epoch 7/50
+20/20 - 0s - 2ms/step - accuracy: 0.6629 - loss: 0.5700
+Epoch 8/50
+20/20 - 0s - 2ms/step - accuracy: 0.6694 - loss: 0.5553
+Epoch 9/50
+20/20 - 0s - 3ms/step - accuracy: 0.6873 - loss: 0.5425
+Epoch 10/50
+20/20 - 0s - 2ms/step - accuracy: 0.7003 - loss: 0.5303
+Epoch 11/50
+20/20 - 0s - 3ms/step - accuracy: 0.7085 - loss: 0.5180
+Epoch 12/50
+20/20 - 0s - 4ms/step - accuracy: 0.7280 - loss: 0.5070
+Epoch 13/50
+20/20 - 0s - 4ms/step - accuracy: 0.7459 - loss: 0.4969
+Epoch 14/50
+20/20 - 0s - 3ms/step - accuracy: 0.7524 - loss: 0.4882
+Epoch 15/50
+20/20 - 0s - 3ms/step - accuracy: 0.7622 - loss: 0.4808
+Epoch 16/50
+20/20 - 0s - 2ms/step - accuracy: 0.7638 - loss: 0.4744
+Epoch 17/50
+20/20 - 0s - 2ms/step - accuracy: 0.7704 - loss: 0.4689
+Epoch 18/50
+20/20 - 0s - 2ms/step - accuracy: 0.7655 - loss: 0.4642
+Epoch 19/50
+20/20 - 0s - 2ms/step - accuracy: 0.7704 - loss: 0.4601
+Epoch 20/50
+20/20 - 0s - 2ms/step - accuracy: 0.7720 - loss: 0.4566
+Epoch 21/50
+20/20 - 0s - 2ms/step - accuracy: 0.7704 - loss: 0.4533
+Epoch 22/50
+20/20 - 0s - 2ms/step - accuracy: 0.7769 - loss: 0.4503
+Epoch 23/50
+20/20 - 0s - 2ms/step - accuracy: 0.7818 - loss: 0.4477
+Epoch 24/50
+20/20 - 0s - 2ms/step - accuracy: 0.7801 - loss: 0.4454
+Epoch 25/50
+20/20 - 0s - 2ms/step - accuracy: 0.7801 - loss: 0.4434
+Epoch 26/50
+20/20 - 0s - 2ms/step - accuracy: 0.7818 - loss: 0.4416
+Epoch 27/50
+20/20 - 0s - 2ms/step - accuracy: 0.7801 - loss: 0.4399
+Epoch 28/50
+20/20 - 0s - 2ms/step - accuracy: 0.7834 - loss: 0.4384
+Epoch 29/50
+20/20 - 0s - 2ms/step - accuracy: 0.7818 - loss: 0.4370
+Epoch 30/50
+20/20 - 0s - 2ms/step - accuracy: 0.7834 - loss: 0.4357
+Epoch 31/50
+20/20 - 0s - 2ms/step - accuracy: 0.7899 - loss: 0.4344
+Epoch 32/50
+20/20 - 0s - 3ms/step - accuracy: 0.7932 - loss: 0.4333
+Epoch 33/50
+20/20 - 0s - 2ms/step - accuracy: 0.7915 - loss: 0.4321
+Epoch 34/50
+20/20 - 0s - 2ms/step - accuracy: 0.7948 - loss: 0.4310
+Epoch 35/50
+20/20 - 0s - 2ms/step - accuracy: 0.7964 - loss: 0.4299
+Epoch 36/50
+20/20 - 0s - 2ms/step - accuracy: 0.7948 - loss: 0.4289
+Epoch 37/50
+20/20 - 0s - 2ms/step - accuracy: 0.7964 - loss: 0.4280
+Epoch 38/50
+20/20 - 0s - 2ms/step - accuracy: 0.7964 - loss: 0.4271
+Epoch 39/50
+20/20 - 0s - 2ms/step - accuracy: 0.7980 - loss: 0.4263
+Epoch 40/50
+20/20 - 0s - 2ms/step - accuracy: 0.7964 - loss: 0.4255
+Epoch 41/50
+20/20 - 0s - 4ms/step - accuracy: 0.7948 - loss: 0.4247
+Epoch 42/50
+20/20 - 0s - 4ms/step - accuracy: 0.7932 - loss: 0.4240
+Epoch 43/50
+20/20 - 0s - 3ms/step - accuracy: 0.7980 - loss: 0.4233
+Epoch 44/50
+20/20 - 0s - 2ms/step - accuracy: 0.7980 - loss: 0.4227
+Epoch 45/50
+20/20 - 0s - 2ms/step - accuracy: 0.8029 - loss: 0.4221
+Epoch 46/50
+20/20 - 0s - 2ms/step - accuracy: 0.8029 - loss: 0.4215
+Epoch 47/50
+20/20 - 0s - 2ms/step - accuracy: 0.8013 - loss: 0.4209
+Epoch 48/50
+20/20 - 0s - 2ms/step - accuracy: 0.8013 - loss: 0.4204
+Epoch 49/50
+20/20 - 0s - 2ms/step - accuracy: 0.8029 - loss: 0.4200
+Epoch 50/50
+20/20 - 0s - 2ms/step - accuracy: 0.8029 - loss: 0.4195
+
+=== Porównanie (dane testowe) ===
+
+Sieć neuronowa: accuracy = 0.727
+              precision    recall  f1-score   support
+
+      zdrowy       0.80      0.78      0.79       100
+    cukrzyca       0.61      0.63      0.62        54
+
+    accuracy                           0.73       154
+   macro avg       0.70      0.70      0.70       154
+weighted avg       0.73      0.73      0.73       154
+
+
+Drzewo decyzyjne: accuracy = 0.799
+              precision    recall  f1-score   support
+
+      zdrowy       0.82      0.88      0.85       100
+    cukrzyca       0.74      0.65      0.69        54
+
+    accuracy                           0.80       154
+   macro avg       0.78      0.76      0.77       154
+weighted avg       0.80      0.80      0.80       154
+
+
+SVM: accuracy = 0.753
+              precision    recall  f1-score   support
+
+      zdrowy       0.80      0.83      0.81       100
+    cukrzyca       0.66      0.61      0.63        54
+
+    accuracy                           0.75       154
+   macro avg       0.73      0.72      0.72       154
+weighted avg       0.75      0.75      0.75       154
+
+=== Przykładowe wywołania sieci ===
+dane [7.0, 159.0, 64.0, 0.0, 0.0, 27.4, 0.294, 40.0] -> 0.82 (odpowiedź: 1, prawda: 0)
+dane [10.0, 68.0, 106.0, 23.0, 49.0, 35.5, 0.285, 47.0] -> 0.29 (odpowiedź: 0, prawda: 0)
+dane [2.0, 122.0, 76.0, 27.0, 200.0, 35.9, 0.483, 26.0] -> 0.20 (odpowiedź: 0, prawda: 0)
+dane [7.0, 114.0, 64.0, 0.0, 0.0, 27.4, 0.732, 34.0] -> 0.37 (odpowiedź: 0, prawda: 1)
+dane [2.0, 74.0, 0.0, 0.0, 0.0, 0.0, 0.102, 22.0] -> 0.00 (odpowiedź: 0, prawda: 0)

@@ -1,0 +1,59 @@
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/train-labels-idx1-ubyte.gz
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/train-images-idx3-ubyte.gz
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/t10k-labels-idx1-ubyte.gz
+Downloading data from https://storage.googleapis.com/tensorflow/tf-keras-datasets/t10k-images-idx3-ubyte.gz
+ 
+=== Sieć mała: [16] ===
+Epoch 1/10
+938/938 - 2s - 2ms/step - accuracy: 0.7640 - loss: 0.6996
+Epoch 2/10
+938/938 - 1s - 1ms/step - accuracy: 0.8391 - loss: 0.4639
+Epoch 3/10
+938/938 - 1s - 1ms/step - accuracy: 0.8509 - loss: 0.4311
+Epoch 4/10
+938/938 - 1s - 1ms/step - accuracy: 0.8572 - loss: 0.4107
+Epoch 5/10
+938/938 - 1s - 1ms/step - accuracy: 0.8619 - loss: 0.3955
+Epoch 6/10
+938/938 - 1s - 1ms/step - accuracy: 0.8658 - loss: 0.3837
+Epoch 7/10
+938/938 - 1s - 1ms/step - accuracy: 0.8692 - loss: 0.3745
+Epoch 8/10
+938/938 - 1s - 1ms/step - accuracy: 0.8712 - loss: 0.3674
+Epoch 9/10
+938/938 - 1s - 1ms/step - accuracy: 0.8723 - loss: 0.3614
+Epoch 10/10
+938/938 - 1s - 1ms/step - accuracy: 0.8735 - loss: 0.3563
+ 
+=== Sieć duża: [256, 128] ===
+Epoch 1/10
+938/938 - 3s - 3ms/step - accuracy: 0.8269 - loss: 0.4844
+Epoch 2/10
+938/938 - 2s - 2ms/step - accuracy: 0.8669 - loss: 0.3635
+Epoch 3/10
+938/938 - 2s - 3ms/step - accuracy: 0.8816 - loss: 0.3236
+Epoch 4/10
+938/938 - 2s - 2ms/step - accuracy: 0.8885 - loss: 0.3000
+Epoch 5/10
+938/938 - 2s - 2ms/step - accuracy: 0.8954 - loss: 0.2798
+Epoch 6/10
+938/938 - 2s - 3ms/step - accuracy: 0.8997 - loss: 0.2645
+Epoch 7/10
+938/938 - 2s - 3ms/step - accuracy: 0.9049 - loss: 0.2506
+Epoch 8/10
+938/938 - 2s - 3ms/step - accuracy: 0.9092 - loss: 0.2364
+Epoch 9/10
+938/938 - 2s - 2ms/step - accuracy: 0.9135 - loss: 0.2256
+Epoch 10/10
+938/938 - 2s - 2ms/step - accuracy: 0.9175 - loss: 0.2151
+ 
+=== Porównanie ===
+sieć mała: parametry=12730, trening=0.876, test=0.856
+sieć duża: parametry=235146, trening=0.910, test=0.876
+ 
+=== Przykładowe wywołania (duża sieć) ===
+obraz 0: sieć mówi 'botek' (100%), prawda: 'botek'
+obraz 1: sieć mówi 'sweter' (100%), prawda: 'sweter'
+obraz 2: sieć mówi 'spodnie' (100%), prawda: 'spodnie'
+obraz 3: sieć mówi 'spodnie' (100%), prawda: 'spodnie'
+obraz 4: sieć mówi 'koszula' (89%), prawda: 'koszula'
